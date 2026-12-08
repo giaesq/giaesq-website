@@ -152,33 +152,19 @@
     h2{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.08;letter-spacing:-.035em;font-weight:800;margin:0;text-wrap:balance}
     section{padding:96px 0}
     @media(max-width:640px){section{padding:68px 0}}
-    .section-head{display:grid;grid-template-columns:220px 1fr;gap:28px;margin-bottom:44px}
-    @media(max-width:760px){.section-head{grid-template-columns:1fr;gap:10px;margin-bottom:32px}}
-    .kicker{font-size:.76rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin:6px 0 0;display:flex;align-items:center;gap:10px}
-    .kicker::after{content:"";height:1px;width:28px;background:var(--line-strong)}
-    @media(max-width:760px){.kicker::after{display:none}}
+    .section-head{margin-bottom:44px}
+    @media(max-width:760px){.section-head{margin-bottom:32px}}
     .section-intro{margin:14px 0 0;color:var(--ink-2);max-width:58ch;font-size:1.05rem;text-wrap:pretty}
 
     /* ---------- Hero ---------- */
     .hero{padding:84px 0 0}
     @media(max-width:640px){.hero{padding:52px 0 0}}
-    .hero-eyebrow{
-      display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;
-      font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
-      margin:0 0 28px;
-    }
-    .hero-eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
     .hero h1{max-width:12ch}
     .hero-lede{margin:30px 0 0;max-width:56ch;font-size:clamp(1.08rem,1.6vw,1.28rem);line-height:1.6;color:var(--ink-2);text-wrap:pretty}
     .hero-lede strong{color:var(--ink);font-weight:700}
-    .opening{margin-top:36px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
-    .opening-badge{
-      display:inline-flex;align-items:center;gap:10px;
-      border:1px solid var(--line-strong);background:#fff;border-radius:999px;
-      padding:10px 16px 10px 13px;font-weight:700;font-size:.95rem;min-height:44px;
-    }
-    .opening-badge .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--accent-soft);flex:none}
-    .opening-badge span{color:var(--muted);font-weight:600}
+    .opening{margin-top:36px;display:flex;flex-wrap:wrap;gap:6px 28px;align-items:baseline}
+    .opening-date{font-weight:700;font-size:.95rem}
+    .opening-date span{color:var(--muted);font-weight:600}
     .countdown{font-size:.95rem;color:var(--muted);font-weight:600}
     .countdown b{color:var(--ink);font-weight:800}
     .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
@@ -209,8 +195,7 @@
     /* ---------- Intro ---------- */
     .intro{padding:0 0 96px}
     @media(max-width:640px){.intro{padding-bottom:68px}}
-    .intro-grid{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:start}
-    @media(max-width:760px){.intro-grid{grid-template-columns:1fr;gap:10px}}
+    .intro-grid{display:block}
     .intro-statement{
       margin:0;font-size:clamp(1.55rem,3vw,2.4rem);line-height:1.25;letter-spacing:-.025em;font-weight:700;max-width:26ch;text-wrap:balance;
     }
@@ -235,9 +220,7 @@
       .practice-row p{grid-column:2 / 3}
       .practice-row .row-arrow{grid-column:3;grid-row:1}
     }
-    .focus-note{margin-top:36px;display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:start}
-    @media(max-width:760px){.focus-note{grid-template-columns:1fr;gap:8px}}
-    .focus-note .label{font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);padding-top:8px}
+    .focus-note{margin-top:36px}
     .focus-note blockquote{margin:0;font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.35;letter-spacing:-.02em;font-weight:700;max-width:28ch;text-wrap:balance}
     .focus-note blockquote em{font-family:"Newsreader", Georgia, serif;font-style:italic;font-weight:500;color:var(--accent-dark)}
     .focus-note p{margin:12px 0 0;color:var(--muted);max-width:52ch;text-wrap:pretty}
@@ -273,8 +256,8 @@
 
     /* ---------- FAQ ---------- */
     .faq{background:var(--bg-soft);border-block:1px solid var(--line)}
-    .faq-grid{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:start}
-    @media(max-width:760px){.faq-grid{grid-template-columns:1fr;gap:10px}}
+    .faq-grid{display:block}
+    .faq-grid h2{margin-bottom:32px}
     details{border-top:1px solid var(--line-strong)}
     details:last-child{border-bottom:1px solid var(--line-strong)}
     summary{
@@ -328,7 +311,6 @@
     .page-hero{padding:72px 0 0}
     @media(max-width:640px){.page-hero{padding-top:48px}}
     .page-hero h1{font-size:clamp(2.6rem,5.5vw,4.4rem);max-width:14ch}
-    .page-hero .hero-eyebrow{margin-bottom:22px}
     .legal-content{max-width:820px;padding-top:48px;padding-bottom:96px}
     @media(max-width:640px){.legal-content{padding-bottom:68px}}
     .legal-content h2{margin:40px 0 10px;font-size:1.5rem;letter-spacing:-.02em}
@@ -423,11 +405,10 @@
   <main id="main" class="page-view" data-page="home">
     <div class="hero">
       <div class="wrap">
-        <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span> Yucaipa, California &nbsp;·&nbsp; A solo practice, built from day one around you</p>
         <h1 id="hero-title">Law Office of <em>Gia Karpouzis</em></h1>
         <p class="hero-lede">Clear, practical counsel for <strong>small businesses, property owners, and families</strong> in Yucaipa and across the Inland Empire — direct access to your attorney, plain language, and no hand-offs to someone you’ve never met.</p>
         <div class="opening" aria-label="Opening information">
-          <span class="opening-badge"><span class="pulse" aria-hidden="true"></span> Opening January 1, 2027 <span>· Friday</span></span>
+          <span class="opening-date">Opening January 1, 2027 <span>· Friday</span></span>
           <span class="countdown" id="countdown">Now taking inquiries for January 2027.</span>
         </div>
         <div class="hero-actions">
@@ -464,7 +445,6 @@
 
     <section class="intro" aria-label="Firm introduction">
       <div class="wrap intro-grid">
-        <p class="kicker">Law Office of Gia Karpouzis</p>
         <p class="intro-statement">Every problem has a solution. The work is finding the one that protects what matters and <em>moves you forward.</em></p>
       </div>
     </section>
@@ -472,11 +452,8 @@
     <section class="practice" id="services" aria-labelledby="services-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Practice</p>
-          <div>
-            <h2 id="services-title">Focus areas, handled <em>personally.</em></h2>
-            <p class="section-intro">These are the matters the practice is built around. Each one starts with intake and a conflicts check, so you know from the first conversation whether and how Gia can help.</p>
-          </div>
+          <h2 id="services-title">Focus areas, handled <em>personally.</em></h2>
+          <p class="section-intro">These are the matters the practice is built around. Each one starts with intake and a conflicts check, so you know from the first conversation whether and how Gia can help.</p>
         </div>
         <div class="practice-list">
           <a class="practice-row" href="#contact">
@@ -511,7 +488,6 @@
           </a>
         </div>
         <div class="focus-note">
-          <span class="label">Not a closed list</span>
           <div>
             <blockquote>Don’t see your matter <em>listed?</em></blockquote>
             <p class="focus-lede">Ask. If I can help, I will — and if it belongs with a specialist, I’ll tell you and point you to one.</p>
@@ -524,10 +500,7 @@
     <section class="approach" id="approach" aria-labelledby="approach-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Working together</p>
-          <div>
-            <h2 id="approach-title">Advice you can understand. <em>Strategy you can use.</em></h2>
-          </div>
+          <h2 id="approach-title">Advice you can understand. <em>Strategy you can use.</em></h2>
         </div>
         <div class="approach-grid">
           <p class="approach-quote">Clear options, direct recommendations, and an honest view of <em>trade-offs.</em></p>
@@ -561,10 +534,7 @@
     <section id="attorney" aria-labelledby="attorney-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Your counsel</p>
-          <div>
-            <h2 id="attorney-title">Grounded in law. Fluent in <em>business reality.</em></h2>
-          </div>
+          <h2 id="attorney-title">Grounded in law. Fluent in <em>business reality.</em></h2>
         </div>
         <div class="attorney-grid">
           <div class="attorney-copy">
@@ -592,10 +562,7 @@
     <section class="faq" aria-labelledby="faq-title">
       <div class="wrap">
         <div class="faq-grid">
-          <div>
-            <p class="kicker">Common questions</p>
-            <h2 id="faq-title" style="margin-top:14px">Before you <em>reach out.</em></h2>
-          </div>
+          <h2 id="faq-title">Before you <em>reach out.</em></h2>
           <div>
             <details>
               <summary>When will the firm begin taking matters?</summary>
@@ -621,11 +588,8 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Contact</p>
-          <div>
-            <h2 id="contact-title">Start with a <em>conversation.</em></h2>
-            <p class="section-intro">The office opens January 1, 2027. Inquiries for January are welcome now — call or email, and you’ll hear back directly from Gia.</p>
-          </div>
+          <h2 id="contact-title">Start with a <em>conversation.</em></h2>
+          <p class="section-intro">The office opens January 1, 2027. Inquiries for January are welcome now — call or email, and you’ll hear back directly from Gia.</p>
         </div>
         <div class="contact-grid">
           <div>
@@ -689,7 +653,7 @@
   </main>
 
   <main class="page-view legal-page" data-page="about" hidden>
-    <header class="page-hero"><div class="wrap"><p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span> Founder &amp; attorney</p><h1>About <em>Gia</em></h1></div></header>
+    <header class="page-hero"><div class="wrap"><h1>About <em>Gia</em></h1></div></header>
     <section class="wrap about-content" aria-label="About Georgia Gia Karpouzis">
       <div class="portrait-slot" role="img" aria-label="Reserved space for a portrait of Gia Karpouzis"><span>Portrait</span></div>
       <article class="about-copy">
@@ -703,13 +667,13 @@
   </main>
 
   <main class="page-view legal-page" data-page="privacy" hidden>
-    <header class="page-hero"><div class="wrap"><p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span> Website policy</p><h1>Privacy <em>policy</em></h1></div></header>
+    <header class="page-hero"><div class="wrap"><h1>Privacy <em>policy</em></h1></div></header>
     <article class="wrap legal-content">
       <p><strong>Effective September 15, 2026.</strong> This policy explains how Law Office of Gia Karpouzis handles information submitted through this website.</p>
       <h2>Information you provide</h2>
       <p>If you use the consultation form, the website prepares an email in your own email application. Your message is not sent by the website itself; it is sent only if you choose to send it from your email account. Please do not include confidential documents or sensitive information in an initial inquiry.</p>
       <h2>Analytics and cookies</h2>
-      <p>Optional Google Analytics measurement runs only after you select “Allow analytics” in the cookie notice and only after the firm configures its measurement ID. Essential website functions do not require analytics. This static site does not store your consent choice between visits, so the notice may appear again.</p>
+      <p>Optional Google Analytics measurement runs only after you select “Allow analytics” in the cookie notice and only after the firm configures its measurement ID. Essential website functions do not require analytics. Your choice is not saved between visits, so the notice may appear again.</p>
       <h2>How information is used</h2>
       <p>Information you email may be used to respond to your inquiry, conduct an initial conflict check, evaluate whether the firm can assist, maintain records, and comply with legal or professional obligations. An inquiry does not create an attorney-client relationship.</p>
       <h2>Sharing and retention</h2>
@@ -723,7 +687,7 @@
   </main>
 
   <main class="page-view legal-page" data-page="terms" hidden>
-    <header class="page-hero"><div class="wrap"><p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span> Website terms</p><h1>Terms and <em>conditions</em></h1></div></header>
+    <header class="page-hero"><div class="wrap"><h1>Terms and <em>conditions</em></h1></div></header>
     <article class="wrap legal-content">
       <p><strong>Effective September 15, 2026.</strong> By using this website, you agree to these terms.</p>
       <h2>General information only</h2>
@@ -745,7 +709,7 @@
   </main>
 
   <main class="page-view legal-page" data-page="thank-you" hidden>
-    <header class="page-hero"><div class="wrap"><p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span> Next step</p><h1>Your email is <em>ready.</em></h1></div></header>
+    <header class="page-hero"><div class="wrap"><h1>Your email is <em>ready.</em></h1></div></header>
     <article class="wrap legal-content empty-state">
       <p>Your email app should have opened with a drafted inquiry. Review it and press send there to complete your message. If it did not open, email <a href="mailto:gia@giaesq.com?subject=Consultation%20inquiry">gia@giaesq.com</a> directly.</p>
       <p>No attorney-client relationship is formed unless conflicts are cleared and a written engagement agreement is signed.</p>
@@ -754,7 +718,7 @@
   </main>
 
   <main class="page-view legal-page" data-page="404" hidden>
-    <header class="page-hero"><div class="wrap"><p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span> Page not found</p><h1>This page is <em>not here.</em></h1></div></header>
+    <header class="page-hero"><div class="wrap"><h1>This page is <em>not here.</em></h1></div></header>
     <article class="wrap legal-content empty-state">
       <p class="error-code">ERROR 404</p>
       <p>The address may be outdated or mistyped. Return to the main website to review services, learn about the firm, or start a consultation inquiry.</p>
